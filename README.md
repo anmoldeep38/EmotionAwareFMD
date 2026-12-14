@@ -1,6 +1,6 @@
 # Emotion-Aware Financial Misinformation Detection
 
-MSc Artificial Intelligence dissertation project investigating whether emotional information can help detect financial misinformation.
+ This project investigating whether emotional information can help detect financial misinformation.
 
 The project studies two questions:
 
